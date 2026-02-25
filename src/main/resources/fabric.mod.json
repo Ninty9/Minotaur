@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "minotaur",
+  "version": "${version}",
+  "name": "Minotaur",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/minotaur/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.ninty9.minotaur.Minotaur"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
